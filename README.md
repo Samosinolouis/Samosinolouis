@@ -1,5 +1,5 @@
 <p align="center">
-  <strong>Senior Service Desk Technician at TTEC</strong><br />
+  <strong>Senior IT Service Desk Technician at TTEC</strong><br />
   Aspiring Cloud and Cybersecurity Engineer | Philippines
 </p>
 
