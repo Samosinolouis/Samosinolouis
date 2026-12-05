@@ -44,4 +44,5 @@ Modular cloud infrastructure deployments with automated provisioning, secure sto
 
 ## Certifications
 
-Microsoft Certified: Azure Fundamentals (AZ-900) ![In Progress](https://img.shields.io/badge/In_Progress-F2A900?style=flat-square)
+Microsoft Certified: Azure Fundamentals (AZ-900) 
+Comptia Security+ [In Progress](https://img.shields.io/badge/In_Progress-F2A900?style=flat-square)
